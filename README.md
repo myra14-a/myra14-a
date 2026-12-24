@@ -29,13 +29,11 @@
 
 **Languages & Frameworks**
 
-<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,bootstrap,cs,java" alt="HTML, CSS, JavaScript, PHP, Laravel, Bootstrap, C#, Java" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,bootstrap,cs,java&theme=light" alt="HTML, CSS, JavaScript, PHP, Laravel, Bootstrap, C#, Java" />
 
 **Database, Tools & Design**
 
-<img src="https://skillicons.dev/icons?i=mysql,wordpress,netlify,figma" alt="MySQL, WordPress, Netlify, Figma" />
-
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
+<img src="https://skillicons.dev/icons?i=mysql,wordpress,netlify,figma&theme=light" alt="MySQL, WordPress, Netlify, Figma" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg" width="48" height="48" alt="Canva" />
 
 </div>
 
@@ -57,8 +55,6 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.shion.dev/api?username=myra14-a&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=myra14-a&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com/?user=myra14-a&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
