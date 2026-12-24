@@ -60,8 +60,5 @@
 <img height="165" src="https://github-readme-stats.shion.dev/api?username=myra14-a&theme=tokyonight&hide_border=true" alt="GitHub stats" />
 <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=myra14-a&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com/?user=myra14-a&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-
-![Profile views](https://komarev.com/ghpvc/?username=myra14-a&color=2A7F9E&style=flat-square)
 
 </div>
